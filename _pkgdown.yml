@@ -1,6 +1,10 @@
 url: https://kjhealy.github.io/nycbuildxwalks/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycbuildxwalks.png
+      alt: "nycbuildxwalks hex logo: a colour photograph of a yellow NYC DOT road roller on new asphalt."
   bslib:
     base_font:
       google: IBM Plex Sans
